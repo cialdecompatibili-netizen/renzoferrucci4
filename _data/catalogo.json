@@ -437,13 +437,13 @@
       }
     },
     {
-      "nome": "Copri pacchetto sigarette uomo",
-      "id": "copri-pacchetto-sigarette-uomo",
+      "nome": "Portasigarette uomo",
+      "id": "portasigarette-uomo",
       "icona": "",
       "genitore": "accessori-uomo",
       "tr": {
         "en": {
-          "nome": "Cigarette pack covers men"
+          "nome": "Cigarette cases men"
         }
       }
     }
@@ -1596,21 +1596,21 @@
     },
     {
       "tipo": "fisico",
-      "id": "copri-pacchetto-sigarette-ostiense-in-pelle",
-      "nome": "Copri pacchetto sigarette Ostiense in pelle",
-      "categoria": "copri-pacchetto-sigarette-uomo",
+      "id": "portasigarette-ostiense-in-pelle",
+      "nome": "Portasigarette Ostiense in pelle",
+      "categoria": "portasigarette-uomo",
       "prezzo_centesimi": 3900,
-      "descrizione": "Un gesto di ogni giorno, trattato con la cura che merita: il pacchetto protetto da una pelle che migliora con l'uso.",
-      "descrizione_completa": "Ci sono gesti che si ripetono ogni giorno e meritano un oggetto all'altezza. Il cuoio vero cambia con chi lo usa, e dopo qualche stagione racconta una storia che nessun'altra pelle ha. Un copri pacchetto in pelle che protegge le sigarette, tiene il pacchetto in ordine e si adatta alla tasca.",
-      "immagine": "assets/images/prodotti/copri-pacchetto-sigarette-ostiense-in-pelle.webp?v=1",
+      "descrizione": "Un gesto di ogni giorno, trattato con la cura che merita: le sigarette protette da una pelle che migliora con l'uso.",
+      "descrizione_completa": "Ci sono gesti che si ripetono ogni giorno e meritano un oggetto all'altezza. Il cuoio vero cambia con chi lo usa, e dopo qualche stagione racconta una storia che nessun'altra pelle ha. Un portasigarette in pelle che custodisce le sigarette, le tiene in ordine e si adatta alla tasca.",
+      "immagine": "assets/images/prodotti/portasigarette-ostiense-in-pelle.webp?v=1",
       "icona": "",
       "visibile": false,
       "collezione": "",
       "tr": {
         "en": {
-          "nome": "Ostiense leather cigarette pack cover",
-          "descrizione": "An everyday gesture, treated with the care it deserves: the pack protected by leather that gets better with use.",
-          "descrizione_completa": "Some gestures repeat every day and deserve an object to match. Real leather changes with the person who uses it, and after a few seasons it tells a story no other leather has. A leather cigarette pack cover that protects the cigarettes, keeps the pack tidy and fits the pocket."
+          "nome": "Ostiense leather cigarette case",
+          "descrizione": "An everyday gesture, treated with the care it deserves: the cigarettes protected by leather that gets better with use.",
+          "descrizione_completa": "Some gestures repeat every day and deserve an object to match. Real leather changes with the person who uses it, and after a few seasons it tells a story no other leather has. A leather cigarette case that keeps the cigarettes safe and tidy and fits the pocket."
         }
       }
     }
