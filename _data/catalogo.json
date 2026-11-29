@@ -435,6 +435,17 @@
           "nome": "Backpacks men"
         }
       }
+    },
+    {
+      "nome": "Copri pacchetto sigarette uomo",
+      "id": "copri-pacchetto-sigarette-uomo",
+      "icona": "",
+      "genitore": "accessori-uomo",
+      "tr": {
+        "en": {
+          "nome": "Cigarette pack covers men"
+        }
+      }
     }
   ],
   "prodotti": [
@@ -1581,6 +1592,26 @@
         "url": "https://www.etsy.com/it/listing/1808222415/zaino-per-laptop-da-16-pollici-in-pelle",
         "acquisto": 158.52,
         "foto": "originale"
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "copri-pacchetto-sigarette-ostiense-in-pelle",
+      "nome": "Copri pacchetto sigarette Ostiense in pelle",
+      "categoria": "copri-pacchetto-sigarette-uomo",
+      "prezzo_centesimi": 3900,
+      "descrizione": "Un gesto di ogni giorno, trattato con la cura che merita: il pacchetto protetto da una pelle che migliora con l'uso.",
+      "descrizione_completa": "Ci sono gesti che si ripetono ogni giorno e meritano un oggetto all'altezza. Il cuoio vero cambia con chi lo usa, e dopo qualche stagione racconta una storia che nessun'altra pelle ha. Un copri pacchetto in pelle che protegge le sigarette, tiene il pacchetto in ordine e si adatta alla tasca.",
+      "immagine": "assets/images/prodotti/copri-pacchetto-sigarette-ostiense-in-pelle.webp?v=1",
+      "icona": "",
+      "visibile": false,
+      "collezione": "",
+      "tr": {
+        "en": {
+          "nome": "Ostiense leather cigarette pack cover",
+          "descrizione": "An everyday gesture, treated with the care it deserves: the pack protected by leather that gets better with use.",
+          "descrizione_completa": "Some gestures repeat every day and deserve an object to match. Real leather changes with the person who uses it, and after a few seasons it tells a story no other leather has. A leather cigarette pack cover that protects the cigarettes, keeps the pack tidy and fits the pocket."
+        }
       }
     }
   ]
